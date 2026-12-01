@@ -87,7 +87,7 @@ The paper includes the SVG. The PNG is only for review.
   | `"half"` | a subfigure of `0.49\columnwidth` | `\linewidth` |
 
 - The `svg` package converts the SVG with Inkscape during the build, so build with `latexmk` and `-shell-escape`. The installed `.latexmkrc` sets this.
-- Commit the SVG, the PNG and the `.sh`. Do not commit the `svg-inkscape/` folder, which the build regenerates.
+- Commit the SVG and the `.sh`. Commit the PNG too, unless the project ignores PNGs to keep the repository small. Do not commit the `svg-inkscape/` folder, which the build regenerates.
 - `paper_kit` stores labels as outlines, so the figure does not depend on installed fonts. Figure math therefore cannot use the paper's LaTeX macros or `siunitx`. Write `\mathrm` instead of `\text`, and units as plain text such as `(K)`.
 - Keep hand-drawn diagrams as editable SVG files in the repository as well.
 - Use a raster image only for content that is a raster, such as a photo. For a heatmap with very many cells, set `rasterized=True` on that artist only, so axes and labels stay vector graphics.
