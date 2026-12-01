@@ -72,7 +72,7 @@ An `Overfull \hbox` means the table is too wide. Ignore underfull boxes.
 \input{tables/<table_name>.tex}
 ```
 
-The fragment carries its own `table` environment, `\caption` and `\label`. Commit the `.tex` and the `.sh`. Commit the PNG too, unless the project ignores PNGs to keep the repository small.
+The fragment carries its own `table` environment, `\caption` and `\label`. Commit the `.tex` and the `.sh`.
 
 ### 6. Write three separate texts
 
